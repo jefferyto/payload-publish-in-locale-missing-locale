@@ -29,7 +29,8 @@
     "react": "19.2.1",
     "react-dom": "19.2.1",
     "sharp": "0.34.2",
-    "@payloadcms/db-sqlite": "3.68.1"
+    "@payloadcms/db-sqlite": "3.68.1",
+    "@payloadcms/translations": "3.68.1"
   },
   "devDependencies": {
     "@playwright/test": "1.56.1",
