@@ -36,4 +36,30 @@ export default buildConfig({
   i18n: {
     supportedLanguages: { en, de },
   },
+  localization: {
+    locales: [
+      {
+        code: 'en',
+        label: {
+          en: 'English',
+          de: 'Englisch',
+        },
+      },
+      {
+        code: 'es',
+        label: {
+          en: 'Spanish',
+          de: 'Spanisch',
+        },
+      },
+      {
+        code: 'de',
+        label: {
+          en: 'German',
+          de: 'Deutsch',
+        },
+      },
+    ],
+    defaultLocale: 'en',
+  },
 })
